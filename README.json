@@ -1231,7 +1231,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-28T05:07:58Z",
-                "open_issues": 1628,
+                "open_issues": 1640,
                 "owner": "raycast",
                 "repo": "extensions",
                 "stars": 7857,
@@ -1252,7 +1252,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-28T05:07:58Z",
-                "open_issues": 1628,
+                "open_issues": 1640,
                 "owner": "raycast",
                 "repo": "extensions",
                 "stars": 7857,
@@ -2366,7 +2366,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:01:51.868Z",
+    "last_updated": "2026-11-29T17:01:12.895Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Readwise libraries, plugins, software, and resources.",
