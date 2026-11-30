@@ -186,7 +186,7 @@ A collection of open-source tools for Readwise and Reader.
 
 ### Logseq
 
-* [logseq-readwise-plugin](https://github.com/hkgnp/logseq-readwise-plugin) ⭐ 65 | 🐛 1 | 🌐 TypeScript | 📅 2026-08-03 - Pull Readwise highlights into Logseq.
+* [logseq-readwise-plugin](https://github.com/hkgnp/logseq-readwise-plugin) ⭐ 64 | 🐛 1 | 🌐 TypeScript | 📅 2026-08-03 - Pull Readwise highlights into Logseq.
 * [logseq-readwise-reader-export](https://github.com/pstuifzand/logseq-readwise-reader-export) ⭐ 5 | 🐛 0 | 🌐 JavaScript | 📅 2024-01-09 - Export blocks to Readwise Reader.
 
 ### Mastodon
@@ -206,8 +206,8 @@ A collection of open-source tools for Readwise and Reader.
 
 ### Raycast
 
-* [readwise-reader](https://github.com/raycast/extensions/tree/main/extensions/readwise-reader) ⭐ 7,857 | 🐛 1,640 | 🌐 TypeScript | 📅 2026-11-28 - extension to interact with Reader.
-* [readwise](https://github.com/raycast/extensions/tree/main/extensions/readwise) ⭐ 7,857 | 🐛 1,640 | 🌐 TypeScript | 📅 2026-11-28 - extension to interact with Readwise.
+* [readwise-reader](https://github.com/raycast/extensions/tree/main/extensions/readwise-reader) ⭐ 7,858 | 🐛 1,638 | 🌐 TypeScript | 📅 2026-11-30 - extension to interact with Reader.
+* [readwise](https://github.com/raycast/extensions/tree/main/extensions/readwise) ⭐ 7,858 | 🐛 1,638 | 🌐 TypeScript | 📅 2026-11-30 - extension to interact with Readwise.
 
 ### RemNote
 
@@ -370,4 +370,4 @@ Contributions are always welcome!
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
