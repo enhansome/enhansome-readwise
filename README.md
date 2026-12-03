@@ -206,8 +206,8 @@ A collection of open-source tools for Readwise and Reader.
 
 ### Raycast
 
-* [readwise-reader](https://github.com/raycast/extensions/tree/main/extensions/readwise-reader) ⭐ 7,864 | 🐛 1,678 | 🌐 TypeScript | 📅 2026-12-01 - extension to interact with Reader.
-* [readwise](https://github.com/raycast/extensions/tree/main/extensions/readwise) ⭐ 7,864 | 🐛 1,678 | 🌐 TypeScript | 📅 2026-12-01 - extension to interact with Readwise.
+* [readwise-reader](https://github.com/raycast/extensions/tree/main/extensions/readwise-reader) ⭐ 7,867 | 🐛 1,661 | 🌐 TypeScript | 📅 2026-12-03 - extension to interact with Reader.
+* [readwise](https://github.com/raycast/extensions/tree/main/extensions/readwise) ⭐ 7,867 | 🐛 1,661 | 🌐 TypeScript | 📅 2026-12-03 - extension to interact with Readwise.
 
 ### RemNote
 
@@ -370,4 +370,4 @@ Contributions are always welcome!
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
